@@ -1,7 +1,14 @@
+# 📊 Data Analyst Portfolio - Pratik Roy
 
-## 📊 Datasets Analyzed
-To demonstrate my ability to handle various data structures without relying on external local files, this script pulls and generates data programmatically:
-* **Healthcare Data (Diabetes & Breast Cancer):** Loaded via `scikit-learn` to analyze patient progression and tumor characteristics.
-* **Botanical Data (Iris):** Classic classification dataset used for categorical distribution analysis.
-* **Chemical/Manufacturing Data (Wine):** Analyzed to find correlations between chemical properties and quality ratings.
-* **Real Estate Data (California Housing):** A synthetic replica generated using `numpy` to demonstrate linear regression and geographic trend mapping.
+Welcome to my data analysis portfolio! This repository contains a collection of projects demonstrating my skills in Python, Exploratory Data Analysis (EDA), Data Visualization, and Machine Learning.
+
+## 📂 Projects Included
+
+### 1. [Data Visualization Portfolio](./Data-Visualisation-Portfolio)
+A comprehensive EDA pipeline analyzing five distinct datasets (Healthcare, Housing, Botanical) using Matplotlib and Seaborn. Features custom dark-theme aesthetics and complex multivariate plotting.
+
+### 2. [E-commerce Sales Prediction (SVM)](./svm)
+A machine learning project utilizing Support Vector Regression (SVR) to forecast continuous sales data based on e-commerce transaction records. Includes data scaling and categorical encoding.
+
+### 3. [Global Cities Analysis](./dta)
+An exploratory analysis of the Top 100 World's Largest Cities dataset.
